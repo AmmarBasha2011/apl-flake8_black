@@ -1,20 +1,20 @@
 {
-  "name": "flake8_black",
-  "package": "flake8-black",
-  "version": "1.0.0",
-  "title": "مكتبة flake8_black — مكتبة flake8_black للغة APL للغة APL",
-  "description": "مكتبة flake8_black للغة APL. كلمات عربية للغة APL تلف حزمة flake8_black.",
-  "entry": "flake8_black_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flake8-black"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flake8_black"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flake8_black"
+ "name": "flake8_black",
+ "package": "flake8-black",
+ "version": "1.0.0",
+ "title": "مكتبة flake8_black للغة APL",
+ "description": "مكتبة flake8_black للغة APL. كلمات عربية للغة APL تلف حزمة flake8_black.",
+ "entry": "flake8_black_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flake8-black"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flake8_black"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flake8_black"
 }
